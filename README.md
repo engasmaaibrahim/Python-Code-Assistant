@@ -108,7 +108,7 @@ streamlit run app.py
 
 ---
 
-## 👩‍💻 Author
+## Author
 
 **Asmaa Ibrahim Moussa**
 AI & Machine Learning Engineer
